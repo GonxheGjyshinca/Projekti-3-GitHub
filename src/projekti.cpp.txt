@@ -1,0 +1,25 @@
+#include <iostream>
+#include <string>
+#include <vector>
+
+using namespace std;
+
+// Enumeracion për statusin e projektit
+enum StatusProjektit {
+    I_Nisur,
+    I_Perfunduar,
+    I_Pezulluar
+};
+
+// Struktura për dizajner
+struct Dizajner {
+    int id;
+    string emri;
+    string pozita;
+    vector<string> projektet;
+};
+
+// Funksion që kthen statusin si tekst
+string merrStatusinSiTekst(StatusProjektit statusi) {
+    switch (statusi) {
+        case I_Nisur: retu_
